@@ -1,0 +1,14 @@
+{
+  "app_name": "BANDANA AI",
+  "package_name": "com.bandana.ai",
+  "version": "1.0.0",
+  "version_code": 1,
+  "build_type": "full",
+  "platform": "android",
+  "languages": [
+    "en",
+    "bn",
+    "hi"
+  ],
+  "update_system": true
+}
